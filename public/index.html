@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomioka — Student Software Developer &amp; Game Developer</title>
+  <meta name="description" content="Tomioka is a student developer from Uzbekistan exploring software engineering, browser-based 3D games, multiplayer systems, and AI-powered applications." />
+  <meta name="theme-color" content="#fafafa" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tomioka — Software Developer Portfolio" />
+  <meta property="og:description" content="Selected projects in game development, multiplayer systems, and AI integration." />
+  <meta property="og:locale" content="en_US" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Tomioka</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Building ideas into real software.</h1>
+          <p class="hero-lead">
+            I’m Tomioka, a student developer from Uzbekistan. I build browser-based 3D games, multiplayer systems, and AI-powered tools — turning ideas into working applications from scratch.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">Featured work</a>
+            <a href="mailto:mirodil0601@gmail.com" class="link-quiet">mirodil0601@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <canvas id="hero-3d-canvas" aria-label="Interactive 3D sculpture. Drag to rotate."></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured projects</h2>
+
+        <div class="work-list">
+          <article class="work-item">
+            <div class="work-meta">Game</div>
+            <div class="work-content">
+              <h3>
+                <button type="button" class="work-title-btn open-project-btn" data-project="signal">
+                  The Last Signal
+                </button>
+              </h3>
+              <p>An atmospheric first-person horror game focused on immersive environments, cinematic lighting, and mobile controls.</p>
+            </div>
+            <div class="work-role">3D Game Dev</div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-meta">Game</div>
+            <div class="work-content">
+              <h3>
+                <button type="button" class="work-title-btn open-project-btn" data-project="neon">
+                  Neon Survivor 3D
+                </button>
+              </h3>
+              <p>A 3D survival game project exploring robot enemies, quests, and WebSocket multiplayer.</p>
+            </div>
+            <div class="work-role">Multiplayer</div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-meta">AI</div>
+            <div class="work-content">
+              <h3>
+                <button type="button" class="work-title-btn open-project-btn" data-project="telegram">
+                  Personal Telegram AI
+                </button>
+              </h3>
+              <p>A personal Telegram assistant prototype integrating Gemini with a Node.js backend.</p>
+            </div>
+            <div class="work-role">AI Integration</div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-meta">App</div>
+            <div class="work-content">
+              <h3>
+                <button type="button" class="work-title-btn open-project-btn" data-project="prayer">
+                  Muslim Prayer Times App
+                </button>
+              </h3>
+              <p>A prayer-time application project focused on schedule accuracy, with additional features planned.</p>
+            </div>
+            <div class="work-role">Application</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="container about-grid">
+        <h2 class="section-title">Technical skills</h2>
+        <div class="about-body">
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h3>Programming</h3>
+              <ul>
+                <li>JavaScript</li>
+                <li>Node.js</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>WebSocket</li>
+                <li>REST API fundamentals</li>
+              </ul>
+            </div>
+            <div class="stack-group">
+              <h3>Tools &amp; platforms</h3>
+              <ul>
+                <li>Git &amp; GitHub</li>
+                <li>Termux</li>
+                <li>Spck Editor</li>
+                <li>npm</li>
+              </ul>
+            </div>
+            <div class="stack-group">
+              <h3>Development areas</h3>
+              <ul>
+                <li>Web development</li>
+                <li>Game development</li>
+                <li>Multiplayer systems</li>
+                <li>AI integration</li>
+                <li>Backend development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <h2 class="section-title">About</h2>
+        <div class="about-body">
+          <p class="about-lead">
+            I enjoy building projects from scratch, solving technical problems, and experimenting with new technologies.
+          </p>
+          <p>
+            I’m currently a student developer focused on software engineering, game development, artificial intelligence, and modern web technologies. My work runs from browser-based 3D games and multiplayer architecture to AI-powered Telegram bots and everyday utility apps — mostly written and tested from an Android-based workflow with Termux and Spck Editor.
+          </p>
+          <p>
+            My long-term goal is to become a senior software engineer and build innovative, scalable software products.
+          </p>
+          <dl class="focus-list">
+            <div>
+              <dt>Location</dt>
+              <dd>Uzbekistan</dd>
+            </div>
+            <div>
+              <dt>Interests</dt>
+              <dd>Full-stack development, game engine architecture, multiplayer networking, UI/UX</dd>
+            </div>
+            <div>
+              <dt>Currently</dt>
+              <dd>Learning, building, and open to collaboration</dd>
+            </div>
+            <div>
+              <dt>Portfolio</dt>
+              <dd>Live portfolio</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="contact-note">
+            Have a project in mind, a question, or just want to say hello? Send a note below or email me directly at
+            <a href="mailto:mirodil0601@gmail.com" class="inline-link">mirodil0601@gmail.com</a>.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="80" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell me about what you're working on" maxlength="4000" required></textarea>
+          </div>
+          <div class="form-footer">
+            <button type="submit" class="btn-primary">Send message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Tomioka</p>
+      <div class="footer-links">
+        <a href="https://github.com/tomiokaai" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/tomiokaai/the-last-signal" target="_blank" rel="noopener noreferrer">The Last Signal</a>
+        <a href="mailto:mirodil0601@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-summary">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span id="modal-meta" class="modal-meta"></span>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">Close</button>
+      </div>
+      <h3 id="modal-title"></h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-details">
+        <div>
+          <h4>Key development areas</h4>
+          <p id="modal-challenge"></p>
+        </div>
+        <div>
+          <h4>Technologies</h4>
+          <p id="modal-outcome"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/scene3d.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>
