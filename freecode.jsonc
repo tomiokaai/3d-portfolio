@@ -1,0 +1,28 @@
+{
+  "template": {
+    "slug": "3d-portfolio",
+    "title": "3D Portfolio",
+    "description": "Showcase your work with a drag-to-rotate 3D sculpture, expandable project case studies, and built-in light and dark themes.",
+    "tags": ["Portfolio", "Websites"],
+    "cover": { "path": "docs/art/cover.webp", "caption": "3D Portfolio homepage" },
+    "screenshots": [
+      {
+        "path": "docs/art/portfolio.webp",
+        "darkPath": "docs/art/portfolio-dark.webp",
+        "caption": "Portfolio and interactive sculpture",
+        "dimensions": { "width": 1620, "height": 1080 }
+      },
+      {
+        "path": "docs/art/work.webp",
+        "darkPath": "docs/art/work-dark.webp",
+        "caption": "Selected work and project case studies"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "darkPath": "docs/art/mobile-dark.webp",
+        "caption": "Portfolio on iPhone Air"
+      }
+    ]
+  },
+  "workspace": { "runtime": "worker" }
+}
